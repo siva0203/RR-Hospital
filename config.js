@@ -15,7 +15,7 @@ window.HMS_CONFIG = {
   testMode: true,   // true = orange bar to switch users without a password. ONLY for testing, never with real patients
   drive: {
     url: "https://script.google.com/macros/s/AKfycbyWEysw8CY9t-EjxmsGTO0nrZ7O63HkHtQd8NHXx1ctTDlAHZ9FPi3hTCedf14qOfV9/exec",   // leave empty: enter it in Administrator > Settings > Cloud & data
-    key: "supperdakanna"    // leave empty: enter it in Administrator > Settings > Cloud & data
+    key: "RRHs5nH9R96QXuFFpvYkdy4wMy9BeauQ"    // leave empty: enter it in Administrator > Settings > Cloud & data
   },
   login: {
     e: "vaworkdesk2026@gmail.com",   // leave empty: each device asks for it once
